@@ -56,12 +56,3 @@ the [AP4060 user manual](https://techcnc.ca/manual/ap4060/) under
 - [TechCNC/Postprocessors](https://github.com/TechCNC/Postprocessors) — Fusion 360, Mastercam,
   and other CAM postprocessors. Use the post from the same date stamp as the machine library
   to keep WCS, tool change, and spindle commands consistent.
-
-## Contact
-
-- Web: [techcnc.ca](https://techcnc.ca)
-- Shop: [shop.techcnc.ca](https://shop.techcnc.ca)
-- Email: [info@techcnc.ca](mailto:info@techcnc.ca)
-- Phone: +1 226-990-0364
-
-Designed &amp; Made in Canada 🇨🇦
