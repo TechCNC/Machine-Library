@@ -2,15 +2,6 @@
 
 Digital twin of the TechCNC CNC Router AP4060 for Autodesk Fusion 360.
 
-## Specifications
-
-| Parameter | Value |
-|---|---|
-| Work envelope | X = 1010 mm · Y = 610 mm · Z = 200 mm |
-| Spindle | BT40 · 10 kW · 24,000 rpm max |
-| Controller | myCNC ET6 |
-| Configurations | Creator · Hobbyist · Standard · Professional · Expert |
-
 ## Files in `Fusion_360/`
 
 - `TechCNC_AP4060_DDMMYYYY.f3d` — Fusion 360 design source of the machine geometry
