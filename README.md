@@ -24,7 +24,7 @@ previous one is kept in place for traceability — always download the most rece
 
 | Machine | Configurations | Status |
 |---|---|---|
-| **CNC Router AP4060** | Creator / Hobbyist / Standard / Professional / Expert | `.f3d` source published · `.machine` in preparation |
+| **CNC Router AP4060** | Creator / Hobbyist / Standard / Professional / Expert | `.f3d` source published · `machine` in preparation |
 
 More machines will be added here as their digital twins are validated.
 
@@ -34,14 +34,14 @@ The `.f3d` is the editable Fusion 360 design of the machine. You can:
 
 - **Open it directly** in Fusion 360 to inspect the machine geometry, take measurements,
   or check clearances against a custom fixture.
-- **Reference it from your own `.machine` definition** if you are building a custom
+- **Reference it from your own `machine` definition** if you are building a custom
   Machine Builder profile.
 - **Use it as visual reference** for sales documents, training material, or CAD
   exchange with integrators.
 
-## How to use the `.machine` library file (once published)
+## How to use the `machine` library file (once published)
 
-1. Download the `.machine` file for your machine configuration.
+1. Download the `machine` file for your machine configuration.
 2. In Fusion 360 → Manufacture workspace → **Manage → Machine Library**.
 3. Expand **Local → My Machines**, click **Import** and select the downloaded file.
 4. Open a Setup → **Machine tab → Select** → pick the imported TechCNC machine.
